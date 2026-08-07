@@ -5,7 +5,7 @@ import { COURSES } from "@/data/courseData";
 export const metadata: Metadata = {
   title: { absolute: "Kerala PSC Civil Engineering Courses | Civilezy" },
   description:
-    "All Kerala PSC Civil Engineering preparation courses — ITI, Diploma, B.Tech/AE and Surveyor. Malayalam audio lessons, live classes, mock tests and Game Arena. Powered by Wincentre (4.8⭐, 1000+ selections).",
+    "All Kerala PSC Civil Engineering preparation courses — ITI, Diploma, B.Tech/AE and Surveyor. Malayalam audio lessons, mock tests and Game Arena. Powered by Wincentre (4.8⭐, 1000+ selections).",
   keywords: [
     "kerala psc civil engineering course",
     "civil psc coaching kerala",
@@ -38,7 +38,7 @@ const COURSE_LIST = [
     title:     "Civil PSC — ITI",
     badge:     "ITI Level",
     pools:     ["KWA", "PWD", "LSGD", "Irrigation"],
-    desc:      "Full-syllabus preparation for Overseer Gr II, Draughtsman, and all ITI-grade Kerala PSC posts. LIVE classes Mon–Fri.",
+    desc:      "Full-syllabus preparation for Overseer Gr II, Draughtsman, and all ITI-grade Kerala PSC posts.",
     price:     "₹1,800/mo",
     color:     "#FF8534",
     bg:        "rgba(255,133,52,0.08)",

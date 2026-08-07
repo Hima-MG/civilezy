@@ -266,7 +266,6 @@ select {
   .deliverables-grid   { grid-template-columns: 1fr !important; }
   .features-grid       { grid-template-columns: 1fr !important; }
   .perf-grid           { grid-template-columns: 1fr !important; }
-  .live-grid           { grid-template-columns: 1fr !important; }
   .wincentre-grid      { grid-template-columns: 1fr !important; }
   .testimonials-grid   { grid-template-columns: 1fr !important; }
   .bonus-grid          { grid-template-columns: 1fr !important; }
@@ -346,17 +345,6 @@ select {
     flex-direction:  column !important;
     align-items:     flex-start !important;
     gap:             8px !important;
-  }
-}
-
-/* ── Live session rows: wrap join-btn below on narrow screens ── */
-@media (max-width: 479px) {
-  .live-session-row      { flex-wrap: wrap    !important; }
-  .live-session-join-btn {
-    width:           100%   !important;
-    justify-content: center !important;
-    text-align:      center !important;
-    margin-top:      6px    !important;
   }
 }
 

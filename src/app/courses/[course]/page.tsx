@@ -9,7 +9,7 @@ type Props = { params: { course: string } };
 const SEO_CONFIG: Record<string, { title: string; description: string; keywords: string[] }> = {
   iti: {
     title:       "PSC Civil ITI Course Kerala | Civilezy",
-    description: "Complete PSC Civil ITI course with live classes, quizzes, and structured preparation. Pool-mapped syllabus for KWA, PWD, LSGD & Irrigation. Powered by Wincentre (4.8⭐).",
+    description: "Complete PSC Civil ITI course with quizzes and structured preparation. Pool-mapped syllabus for KWA, PWD, LSGD & Irrigation. Powered by Wincentre (4.8⭐).",
     keywords: [
       "iti civil psc kerala",
       "kerala psc civil coaching",
@@ -26,7 +26,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords:
   },
   diploma: {
     title:       "PSC Civil Diploma Course Kerala | Civilezy",
-    description: "Best PSC Civil Diploma course in Kerala. Covers PWD, Irrigation, LSGD, KWA, Harbour & KSEB pools. Malayalam audio lessons, live classes, smart quiz system. Powered by Wincentre (4.8⭐).",
+    description: "Best PSC Civil Diploma course in Kerala. Covers PWD, Irrigation, LSGD, KWA, Harbour & KSEB pools. Malayalam audio lessons, smart quiz system. Powered by Wincentre (4.8⭐).",
     keywords: [
       "diploma civil psc kerala",
       "kerala psc civil coaching",

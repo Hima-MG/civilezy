@@ -29,7 +29,6 @@ export interface CourseData {
   deliverables: string[];
   features: { icon: string; title: string; desc: string }[];
   performance: { icon: string; title: string; desc: string }[];
-  liveClasses?: { schedule: string; topics: string[] };
   testimonials: CourseTestimonial[];
   bonus: { icon: string; title: string; desc: string }[];
   faq: { q: string; a: string }[];
@@ -38,7 +37,7 @@ export interface CourseData {
 export const COURSES: Record<string, CourseData> = {
   iti: {
     title: "Civil PSC – ITI",
-    subtitle: "Stop random preparation. Follow a complete system with LIVE classes, smart lessons, and unlimited practice.",
+    subtitle: "Stop random preparation. Follow a complete system with smart lessons and unlimited practice.",
     badge: "ITI Level Course",
     emoji: "🔧",
     pools: ["KWA", "PWD", "LSGD", "Irrigation"],
@@ -57,7 +56,6 @@ export const COURSES: Record<string, CourseData> = {
     },
     highlights: [
       "Full Syllabus Coverage",
-      "LIVE Classes (Mon–Fri)",
       "Malayalam + Smart Learning",
       "Practice Until You Master",
       "Live Leaderboard",
@@ -71,7 +69,7 @@ export const COURSES: Record<string, CourseData> = {
     ],
     solutions: [
       { icon: "🗺️", title: "Study → Revise → Practice", desc: "A proven 3-step system that takes you from understanding to rank-readiness." },
-      { icon: "🏠", title: "All-in-One Platform", desc: "Video lessons, audio, quizzes, and live classes — all in one place." },
+      { icon: "🏠", title: "All-in-One Platform", desc: "Video lessons, audio, and quizzes — all in one place." },
       { icon: "🎧", title: "Malayalam Audio Lessons", desc: "Understand complex concepts in your mother tongue. Study on the go, anywhere." },
       { icon: "📊", title: "Live Leaderboard", desc: "See your rank among all students. Real competition drives real preparation." },
     ],
@@ -89,7 +87,6 @@ export const COURSES: Record<string, CourseData> = {
     ],
     deliverables: [
       "Full ITI syllabus — KWA, PWD, LSGD & Irrigation categories covered",
-      "LIVE Classes Monday–Friday at 7:30 PM – 8:30 PM with recordings",
       "Graded quizzes after each lesson with unlimited attempts",
       "Live leaderboard to track your rank among all students",
     ],
@@ -106,15 +103,6 @@ export const COURSES: Record<string, CourseData> = {
       { icon: "🔄", title: "Unlimited Attempts", desc: "Retry any quiz as many times as needed until you master the topic." },
       { icon: "📊", title: "Live Leaderboard", desc: "See your rank among all ITI students. Real competition drives real preparation." },
     ],
-    liveClasses: {
-      schedule: "Monday–Friday, 7:30 PM – 8:30 PM",
-      topics: [
-        "Cyclic syllabus — all topics covered in rotation",
-        "Recordings available — never miss a class",
-        "Doubt clearing — ask questions live",
-        "Exam strategy and last-minute revision",
-      ],
-    },
     testimonials: [
       {
         name: "Sajeev",
@@ -129,7 +117,7 @@ export const COURSES: Record<string, CourseData> = {
       {
         name: "Priya KS",
         role: "First Grade Overseer, LSGD",
-        text: "Perfect for working students. LIVE classes in the evening, recordings for anything I missed — I could prepare without leaving my job.",
+        text: "Perfect for working students. Recorded lessons and Malayalam audio meant I could prepare without leaving my job.",
       },
       {
         name: "Rahul M.",

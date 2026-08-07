@@ -135,7 +135,7 @@ export default function MockTestPage() {
             Want Full Course Access?
           </h2>
           <p style={{ color: "rgba(255,255,255,0.62)", fontSize: "15px", lineHeight: 1.72, maxWidth: "520px", margin: "0 auto 28px" }}>
-            Game Arena is free. For structured preparation with live classes, audio lessons, and 1,500+ mock tests — enroll in your course.
+            Game Arena is free. For structured preparation with audio lessons and 1,500+ mock tests — enroll in your course.
           </p>
           <div style={{ display: "flex", gap: "14px", justifyContent: "center", flexWrap: "wrap" }}>
             <Link href="/courses" style={{ background: "linear-gradient(135deg, #FF6200, #FF8534)", color: "#fff", padding: "13px 28px", borderRadius: "10px", fontWeight: 700, fontSize: "14px", textDecoration: "none", fontFamily: "Rajdhani, sans-serif", display: "inline-block" }}>View All Courses →</Link>

@@ -303,14 +303,13 @@ Key features:
 • Earn XP points for correct answers and speed
 • Live Leaderboard: Daily, Weekly, and Monthly rankings
 • Performance Analytics: track your weak areas and improvement
-• Daily CivilWar: live sessions at 6:20 PM every day (Zoom)
 
 Why it works: Game Arena makes studying engaging and competitive. You improve faster when you practice under time pressure against real opponents — just like the actual PSC exam environment.
 
 Game Arena is included FREE with every CivilEzy membership (ITI, Diploma, B.Tech, Surveyor).
 
 Access: Login to learn.civilezy.in → Game Arena section.`,
-    keywords: ["game arena", "game", "arena", "competitive", "leaderboard", "battle", "mcq game", "ranking", "xp", "points", "civilwar", "live session", "zoom", "daily", "performance", "weekly leaderboard", "monthly leaderboard"],
+    keywords: ["game arena", "game", "arena", "competitive", "leaderboard", "battle", "mcq game", "ranking", "xp", "points", "daily", "performance", "weekly leaderboard", "monthly leaderboard"],
     category: "General",
     url: "https://civilezy.in/game-arena",
     status: "active",
@@ -547,32 +546,11 @@ What you'll find in the dashboard:
 • Game Arena for competitive practice
 • Leaderboard and performance stats
 • Study Circle community
-• Live session schedules
 
 If you face any login issues, use the "Report Issue" button on civilezy.in or contact WhatsApp 90723 45630.`,
     keywords: ["access course", "how to access", "login", "learn.civilezy.in", "dashboard", "start learning", "how to use", "after purchase", "after enrollment", "credentials", "username password"],
     category: "Courses",
     url: "https://learn.civilezy.in",
-    status: "active",
-  },
-
-  {
-    source: "static",
-    title: "Live Sessions — CivilWar and Overseer Revision",
-    content: `CivilEzy conducts free live sessions for all students:
-
-1. CivilEzy CivilWar (Daily at 6:20 PM — Zoom)
-   Rapid-fire PSC Civil Engineering discussion, strategy, question battles, and exam-oriented learning.
-   Platform: Zoom
-
-2. Overseer Grade III Revision (Daily at 9:30 PM — YouTube Live)
-   Live revision sessions focused on upcoming Overseer Grade III (LSGD) examinations.
-   Platform: YouTube Live
-
-Both sessions are available to all CivilEzy members. Check your dashboard for the latest session links or follow the CivilEzy Telegram channel: t.me/civilezy_psc`,
-    keywords: ["live session", "live class", "civilwar", "zoom", "youtube live", "overseer revision", "daily session", "6:20 pm", "9:30 pm", "online class", "live lecture"],
-    category: "Courses",
-    url: "https://civilezy.in",
     status: "active",
   },
 

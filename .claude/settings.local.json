@@ -67,7 +67,8 @@
       "Bash(npx firebase *)",
       "PowerShell(npx tsc --noEmit)",
       "PowerShell(npm run lint)",
-      "PowerShell(npm run build)"
+      "PowerShell(npm run build)",
+      "Bash(npm run *)"
     ]
   }
 }

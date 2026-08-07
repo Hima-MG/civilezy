@@ -7,36 +7,6 @@ import { EXTERNAL_URLS } from "@/lib/constants";
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 const LMS_FREE_TEST = EXTERNAL_URLS.demo;
-const LMS_LOGIN = EXTERNAL_URLS.login;
-
-const LIVE_SESSIONS = [
-  {
-    id:          "civilwar",
-    icon:        "⚔️",
-    title:       "CivilEzy CivilWar",
-    badge:       "🔴 LIVE DAILY",
-    time:        "Daily at 6:20 PM",
-    description: "Rapid-fire PSC Civil Engineering discussion, strategy, question battles, and exam-oriented learning.",
-    btnLabel:    "Join Zoom Session",
-    link:        "https://us06web.zoom.us/j/84807826367?pwd=9DCTBwpz5f3jLCcP7HEMZTA8hDAuHe.1",
-    accentColor: "#FF6200",
-    accentBg:    "rgba(255,98,0,0.12)",
-    accentBorder:"rgba(255,98,0,0.28)",
-  },
-  {
-    id:          "overseer",
-    icon:        "🔥",
-    title:       "Overseer Grade III Revision",
-    badge:       "🔴 LIVE DAILY",
-    time:        "Daily at 9:30 PM",
-    description: "Live revision sessions focused on upcoming Overseer Grade III (LSGD) examinations.",
-    btnLabel:    "Watch YouTube Live",
-    link:        "https://www.youtube.com/live/bUrgdfzYMeI?si=TFKAVC8bIIiLxSy4",
-    accentColor: "#FF4444",
-    accentBg:    "rgba(255,68,68,0.1)",
-    accentBorder:"rgba(255,68,68,0.28)",
-  },
-] as const;
 
 const TRUST_METRICS = [
   { icon: "🏛️", num: "18+",    label: "Years Legacy",     sub: "Backed by Wincentre Since 2008" },
@@ -155,189 +125,22 @@ export default function Hero() {
               >
                 🚀 Start Demo Course
               </a>
-              <a
-                href={LIVE_SESSIONS[0].link}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Join CivilWar Live Zoom session — opens in new tab"
+              <Link
+                href="/courses"
+                aria-label="Explore all CivilEzy courses"
                 className="hero-cta-btn hero-cta-secondary"
                 style={{ background:"transparent", color:"#ffffff", border:"2px solid rgba(255,255,255,0.3)", padding:"14px 28px", borderRadius:"50px", fontFamily:"Nunito, sans-serif", fontSize:"16px", fontWeight:600, cursor:"pointer", transition:"border-color 0.2s, background 0.2s", display:"inline-flex", alignItems:"center", gap:"8px", textDecoration:"none" }}
                 onMouseEnter={onSecondaryEnter}
                 onMouseLeave={onSecondaryLeave}
               >
-                ⚔️ Join CivilWar Live
-              </a>
+                📚 Explore Courses
+              </Link>
             </div>
 
             {/* CTA microcopy */}
             <p className="hero-microcopy" style={{ fontSize:"12.5px", color:"rgba(255,255,255,0.58)", marginBottom:"24px", letterSpacing:"0.2px" }}>
               No registration &nbsp;·&nbsp; Free Demo &nbsp;·&nbsp; Real PSC Questions
             </p>
-
-            {/* ── Live Learning Panel ── */}
-            <div
-              className="live-panel"
-              style={{
-                background: "rgba(255,255,255,0.04)",
-                border: "1px solid rgba(255,255,255,0.1)",
-                borderRadius: "16px",
-                overflow: "hidden",
-                marginBottom: "28px",
-                backdropFilter: "blur(10px)",
-              }}
-            >
-              {/* Header */}
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "8px",
-                  padding: "10px 16px",
-                  borderBottom: "1px solid rgba(255,255,255,0.07)",
-                  background: "rgba(255,68,68,0.06)",
-                }}
-              >
-                <span
-                  style={{
-                    width: "8px",
-                    height: "8px",
-                    borderRadius: "50%",
-                    background: "#FF4444",
-                    flexShrink: 0,
-                    animation: "pulseDot 2s infinite",
-                  }}
-                />
-                <span
-                  style={{
-                    fontSize: "11px",
-                    fontWeight: 800,
-                    color: "#FF8888",
-                    letterSpacing: "0.8px",
-                    textTransform: "uppercase" as const,
-                    fontFamily: "Nunito, sans-serif",
-                  }}
-                >
-                  🔴 LIVE TODAY
-                </span>
-              </div>
-
-              {/* Session rows */}
-              {LIVE_SESSIONS.map((session, idx) => (
-                <div
-                  key={session.id}
-                  className="live-session-row"
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "14px",
-                    padding: "14px 16px",
-                    borderBottom: idx < LIVE_SESSIONS.length - 1 ? "1px solid rgba(255,255,255,0.06)" : "none",
-                  }}
-                >
-                  {/* Icon bubble */}
-                  <div
-                    style={{
-                      width: "40px",
-                      height: "40px",
-                      borderRadius: "10px",
-                      background: session.accentBg,
-                      border: `1px solid ${session.accentBorder}`,
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontSize: "18px",
-                      flexShrink: 0,
-                    }}
-                  >
-                    {session.icon}
-                  </div>
-
-                  {/* Info */}
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div
-                      style={{
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "8px",
-                        marginBottom: "2px",
-                        flexWrap: "wrap" as const,
-                      }}
-                    >
-                      <span
-                        style={{
-                          fontSize: "13px",
-                          fontWeight: 700,
-                          color: "#fff",
-                          fontFamily: "Nunito, sans-serif",
-                          lineHeight: 1.3,
-                        }}
-                      >
-                        {session.title}
-                      </span>
-                      <span
-                        style={{
-                          fontSize: "9px",
-                          fontWeight: 800,
-                          color: "#FF8888",
-                          background: "rgba(255,68,68,0.15)",
-                          border: "1px solid rgba(255,68,68,0.3)",
-                          borderRadius: "20px",
-                          padding: "2px 7px",
-                          letterSpacing: "0.5px",
-                          textTransform: "uppercase" as const,
-                          fontFamily: "Nunito, sans-serif",
-                          whiteSpace: "nowrap" as const,
-                        }}
-                      >
-                        {session.badge}
-                      </span>
-                    </div>
-                    <div
-                      style={{
-                        fontSize: "11px",
-                        color: session.accentColor,
-                        fontWeight: 600,
-                        fontFamily: "Nunito, sans-serif",
-                      }}
-                    >
-                      {session.time}
-                    </div>
-                  </div>
-
-                  {/* Join button */}
-                  <a
-                    href={session.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="live-session-join-btn"
-                    style={{
-                      flexShrink: 0,
-                      background: session.accentBg,
-                      border: `1px solid ${session.accentBorder}`,
-                      borderRadius: "8px",
-                      padding: "7px 13px",
-                      fontSize: "11px",
-                      fontWeight: 700,
-                      color: session.accentColor,
-                      fontFamily: "Nunito, sans-serif",
-                      textDecoration: "none",
-                      whiteSpace: "nowrap" as const,
-                      transition: "background 0.2s, border-color 0.2s",
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.background = `${session.accentBg.replace("0.1", "0.22").replace("0.12", "0.22")}`;
-                      e.currentTarget.style.borderColor = session.accentColor;
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.background = session.accentBg;
-                      e.currentTarget.style.borderColor = session.accentBorder;
-                    }}
-                  >
-                    {session.btnLabel}
-                  </a>
-                </div>
-              ))}
-            </div>
 
           </div>
 
@@ -391,7 +194,6 @@ export default function Hero() {
           .hero-subtext      { max-width: 100% !important; margin-bottom: 18px !important; }
           .hero-social-proof { margin-bottom: 16px !important; }
           .hero-microcopy    { margin-bottom: 10px !important; text-align: center !important; }
-          .live-panel        { margin-bottom: 0    !important; border-radius: 12px !important; }
         }
 
         /* ── Social proof wrapping ── */
@@ -438,23 +240,6 @@ export default function Hero() {
         @media (max-width: 360px) {
           .hero-cta-primary,
           .hero-cta-secondary { font-size: 14px !important; min-width: 180px !important; }
-        }
-
-        /* ─────────────────────────────────────────────────────────────
-           LIVE SESSIONS PANEL — compact rows on mobile
-           ─────────────────────────────────────────────────────────────*/
-        @media (max-width: 640px) {
-          .live-session-row { padding: 10px 12px !important; gap: 10px !important; }
-        }
-        @media (max-width: 479px) {
-          .live-session-row      { flex-wrap: wrap !important; align-items: flex-start !important; }
-          .live-session-join-btn {
-            width:           100%  !important;
-            justify-content: center !important;
-            text-align:      center !important;
-            margin-top:      6px   !important;
-            padding:         8px 14px !important;
-          }
         }
 
         /* ─────────────────────────────────────────────────────────────
